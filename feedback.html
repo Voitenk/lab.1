@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FunLearn Kids — Зворотній зв’язок</title>
+  <style>
+    img {
+      max-width: 100px;
+    }
+    .footer {
+      display: flex;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display: flex; align-items: center;">
+      <a href="#!">
+        <img src="img/funlearn_logo.svg" alt="Логотип FunLearn Kids">
+      </a>
+      <p>FunLearn Kids</p>
+    </div>
+    <a href="index.html">← На головну</a>
+  </header>
+
+  <main>
+    <section id="feedback">
+      <h1>Зворотній зв’язок</h1>
+      <p>Заповніть форму нижче — ми відповімо на вказаний e-mail.</p>
+
+      <form action="index.html" method="post">
+        <fieldset>
+          <legend>Персональна інформація</legend>
+
+          <label for="parent-name">Прізвище та ім’я батьків:</label>
+          <input type="text" id="parent-name" name="parent_name" required>
+
+          <label for="parent-email">E-mail батьків:</label>
+          <input type="email" id="parent-email" name="parent_email" required>
+
+          <label for="child-age">Вік дитини:</label>
+          <input type="number" id="child-age" name="child_age" min="3" max="16"required>
+
+          <label>Стать дитини:</label>
+          <div>
+            <label><input type="radio" name="child_gender" value="boy" required> Хлопчик</label>
+            <label><input type="radio" name="child_gender" value="girl"> Дівчинка</label>
+          </div>
+        </fieldset>
+
+        <label for="purpose">Мета зворотнього зв’язку:</label>
+        <select id="purpose" name="purpose" required>
+          <option value="">Оберіть мету</option>
+          <option value="cooperation">Співпраця</option>
+          <option value="complaint_quality">Скарга на неякісний контент</option>
+          <option value="suggestion">Пропозиція</option>
+          <option value="bug">Наявність помилки</option>
+        </select>
+
+        <label for="details">Детально:</label>
+        <textarea id="details" name="details" maxlength="500" placeholder="Опишіть деталі звернення (до 500 символів)"></textarea>
+
+        <label style="margin-top:12px;">
+          <input type="checkbox" name="consent" required>
+          Погоджуюся на обробку персональних даних
+        </label>
+
+        <div>
+          <button type="submit">Відправити</button>
+          <button type="reset">Очистити</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer">
+      <div>
+        <h4>Адреса</h4>
+        <p>вул. Дитяча, 10<br>Київ, 01001, Україна</p>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <p>+38 (067) 000-00-00<br>+38 (099) 000-00-00</p>
+      </div>
+      <div>
+        <h4>Email</h4>
+        <p>info@funlearn.ua<br>support@funlearn.ua</p>
+      </div>
+    </div>
+    <p style="color:#666;" >&copy; 2025 FunLearn Kids. Всі права захищені.</p>
+  </footer>
+</body>
+</html>
